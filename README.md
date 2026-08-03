@@ -180,25 +180,6 @@ It enables stakeholders to:
 - Identify high-performing product categories.
 - Support strategic business decisions using interactive analytics.
 
-# Project Structure
-
-```
-Adidas-US-Sales-Dashboard
-│
-├── Dataset
-│   └── Adidas_US_Sales.xlsx
-│
-├── Dashboard
-│   └── Adidas_US_Sales.pbix
-│
-├── Images
-│   └── Adidas_Dashboard.png
-│
-├── README.md
-│
-└── LICENSE
-```
-
 # How to Run
 
 1. Clone this repository.
