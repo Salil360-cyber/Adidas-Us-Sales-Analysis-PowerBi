@@ -180,16 +180,6 @@ It enables stakeholders to:
 - Identify high-performing product categories.
 - Support strategic business decisions using interactive analytics.
 
-# How to Run
-
-1. Clone this repository.
-
-2. Open the `.pbix` file using **Microsoft Power BI Desktop**.
-
-3. Refresh the dataset if required.
-
-4. Explore the dashboard using interactive slicers.
-
 # Skills Demonstrated
 
 - Microsoft Power BI
