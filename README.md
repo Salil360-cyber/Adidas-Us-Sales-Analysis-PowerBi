@@ -65,7 +65,8 @@ The dataset contains Adidas US sales transactions including:
 | 📈 Total Profit | **$332.13M** |
 | 📦 Total Units Sold | **18M** |
 | 💲 Average Price Per Unit | **45.22** |
-| 📊 Profit Margin | **42.30%** |
+| 📊 Profit Margin (total profit ÷ total sales) | **36.91%** |
+| 📊 Average operating margin per sale | **42.30%** (simple average of the margin column) |
 
  **Note:** KPI values shown above represent the **default dashboard view**. They automatically update when users apply filters such as Month, Year, Region, Retailer, Product, or Sales Method.
 
@@ -86,7 +87,6 @@ Compare sales contribution across different US regions.
 | Southeast | **18.13%** |
 | South | **16.08%** |
 | Midwest | **15.09%** |
-| East | **0.03%** |
 
 ### State-wise Sales
 
@@ -141,12 +141,12 @@ All visuals and KPI cards update automatically based on the selected filters.
 - Generated **$899.90M** in total sales.
 - Achieved **$332.13M** in operating profit.
 - Sold approximately **18 million units**.
-- Maintained a **42.30% operating profit margin**.
+- Maintained a **36.91% operating profit margin** (total operating profit ÷ total sales). The simple average of the per-sale margin column is higher, at 42.30%.
 
 ### Monthly Trends
 
-- **July** recorded the highest monthly sales (**$95M**).
-- **August** followed with **$92M**.
+- **July** recorded the highest monthly sales (**$95.5M**, January to December of 2020 and 2021 combined).
+- **August** followed with **$92.2M**.
 - **March** recorded the lowest monthly sales (**$57M**).
 - Sales recovered strongly during the final quarter.
 
